@@ -3,16 +3,14 @@
 
 # Emran Nasser
 
-**Software Engineer & AI Researcher**  
-_Specializing in AI-Enhanced ERP Systems, Healthcare Technology, and Predictive Analytics_
+**Software Engineer | Web & Mobile Application Development**
+
+Building practical web platforms and cross-platform mobile applications, with additional experience in secure systems, local-first architecture, AI, and data processing.
 
 <br>
 
 <a href="mailto:amran.naser@ibbuniv.edu.ye">
   <img src="https://img.shields.io/badge/Email-amran.naser%40ibbuniv.edu.ye-B31B1B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="mailto:amrannaser3@gmail.com">
-  <img src="https://img.shields.io/badge/Email-amrannaser3%40gmail.com-B31B1B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://www.linkedin.com/in/emran-nasser-456b16262">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -20,41 +18,80 @@ _Specializing in AI-Enhanced ERP Systems, Healthcare Technology, and Predictive 
 <a href="https://github.com/Emran025">
   <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
-
-<br><br>
+<a href="https://huggingface.co/Emran025/">
+  <img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+</a>
 
 </div>
 
-## Professional Profile
+## Engineering Focus
 
-I am a **Software Engineer** and **Researcher** dedicated to revolutionizing enterprise and healthcare solutions. My primary focus is developing **Next-Generation ERP Systems** integrated with **Artificial Intelligence** to automate decision-making and optimize resource allocation. I also architect the convergence of **mobile ecosystems** and **IoT networks** for real-time monitoring. I am driven by the application of rigorous **mathematical modeling** to advance both business intelligence and diagnostic accuracy.
+My primary focus is software engineering for **web platforms and mobile applications**. I work across frontend interfaces, backend services, REST APIs, databases, local-first workflows, and product-oriented system design.
 
-| **Core Competencies**                                                                                                                                                                                                      | **Research Focus**                                                                                                                                                                                                       |
-| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| • **Intelligent ERPs:** AI-driven modules for process automation.<br>• **AI & Machine Learning:** Predictive modeling for business & health.<br>• **Systems Architecture:** Scalable, secure enterprise infrastructure. | • **Enterprise Intelligence:** AI integration in business workflows.<br>• **Medical Diagnostics:** AI-driven early detection systems.<br>• **Computational Theory:** Applied mathematics in algorithmic optimization. |
+My projects cover business management, education, finance, document automation, and secure administration. I also use AI, data processing, cryptography, and IoT-related techniques when they add clear value to the product.
 
-<br>
+## Selected Projects
 
-## Technical Proficiency
+### 1. [accore ERP](https://github.com/Emran025/accore-erp)
 
-| **Domain**           | **Technology Stack**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Languages**        | ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat-square&logo=r&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat-square&logo=c-sharp&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat-square&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) |
-| **AI & DS (Python)** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit_learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&logo=Keras&logoColor=white)                                                                                                                                                           |
-| **AI & DS (R)**      | ![ggplot2](https://img.shields.io/badge/ggplot2-%23321545.svg?style=flat-square&logo=ggplot2&logoColor=white) ![dplyr](https://img.shields.io/badge/dplyr-%23106ba3.svg?style=flat-square&logo=r&logoColor=white) ![Shiny](https://img.shields.io/badge/shiny-%23004C88.svg?style=flat-square&logo=r&logoColor=white) ![Caret](https://img.shields.io/badge/caret-%23d81b60.svg?style=flat-square&logo=r&logoColor=white) ![Tidyr](https://img.shields.io/badge/tidyr-%234285F4.svg?style=flat-square&logo=r&logoColor=white)                                                                                                                                                                                                                                                                                                                          |
-| **Data Mining**      | ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-%233776AB.svg?style=flat-square&logo=python&logoColor=white) ![Scrapy](https://img.shields.io/badge/scrapy-%2360A839.svg?style=flat-square&logo=scrapy&logoColor=white) ![Selenium](https://img.shields.io/badge/selenium-%2343B02A.svg?style=flat-square&logo=selenium&logoColor=white) ![rvest](https://img.shields.io/badge/rvest-%23276DC3.svg?style=flat-square&logo=r&logoColor=white)                                                                                                                                                                                                                                                                                                                                                                                               |
-| **Web & Mobile**     | ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat-square&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Spring Boot](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)                                                                                                                                                                                                                                                        
-| **.NET (Desktop)** | ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![WinForms](https://img.shields.io/badge/WinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white) |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Infrastructure**   | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-07405e.svg?style=flat-square&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase)|
+**Full-stack enterprise web application** built with Laravel, Next.js, TypeScript, and PHP.
 
-<br>
+- Integrates sales, purchasing, inventory, finance, human resources, and payroll workflows.
+- Includes role-based access, multi-level approvals, real-time business data processing, automated ledger postings, multi-language support, and electronic invoicing.
 
-<div align="center">
-  <h3> Collaboration & Impact</h3>
-  <p>I am actively seeking conceptual and technical partnerships at the nexus of <b>AI, IoT, and Healthcare</b>.</p>
-  
-  <a href="https://www.buymeacoffee.com/Emran025">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="45" alt="Support Me" />
-  </a>
-</div>
-<br>
+### 2. [Certificate Studio](https://github.com/Emran025/Certificate-Studio)
+
+**Offline-first cross-platform Flutter application** for certificate authoring, generation, management, and verification.
+
+- Supports template design, Excel recipient-data mapping, batch generation, PDF/image export, digital signatures, and cryptographic verification.
+- Uses local-first workflows so projects, templates, data, identities, and verification operations can be managed without a permanent backend connection.
+
+### 3. [Shafeea Platform](https://github.com/Emran025/shafeea-platform)
+
+**Educational web platform and backend ecosystem** built with Laravel, Inertia.js, TypeScript, and MySQL for Quranic memorization schools.
+
+- Provides student-progress tracking, teacher workflows, administrative management, reporting, and RESTful services.
+- Acts as the central web and backend layer for the related [Shafeea Teach](https://github.com/Emran025/shafeea_teach) and [Shafeea Student](https://github.com/Emran025/shafeea_student) Flutter applications.
+
+> Shafeea Teach and Shafeea Student are application modules within the same Shafeea ecosystem, not separate unrelated products.
+
+### 4. [Qayd (قيد)](https://github.com/Emran025/qayd)
+
+**Local-first mobile accounting application** built with Flutter and Dart.
+
+- Models personal finance and bilateral financial mediation using double-entry accounting principles.
+- Explores local data ownership, cryptographic identity, encrypted storage, and privacy-sensitive financial workflows.
+
+### 5. [acsys360](https://github.com/Emran025/acsys360)
+
+**Flutter desktop IDE and compiler environment** for an Arabic programming language, with a compiler component written in C.
+
+- Provides RTL editing, diagnostics, file management, and compiler integration.
+- Separates lexical analysis, parsing, AST/IR inspection, interpretation, and code generation through a JSON-based protocol.
+
+### 6. [Super Admin Agent](https://github.com/Emran025/super_admin_agent_app)
+
+**Secure Flutter mobile agent** designed around Clean Architecture and zero-trust principles.
+
+- Implements cryptographically signed push-based 2FA, SMS OTP integration, secure key storage, payment-notification monitoring, and append-only audit logging.
+- Explores verifiable communication between mobile clients and backend administrative systems.
+
+## Technology Stack
+
+### Core Web & Mobile
+
+`TypeScript` · `JavaScript` · `React` · `Next.js` · `Laravel` · `Inertia.js` · `Flutter` · `Dart` · `PHP` · `REST APIs`
+
+### Data & Infrastructure
+
+`MySQL` · `PostgreSQL` · `SQLite` · `MongoDB` · `Git` · `Docker` · `AWS`
+
+### Additional Technical Experience
+
+`Python` · `C` · `C++` · `Java` · `C#` · `R` · `BERT` · `PyTorch` · `TensorFlow` · `scikit-learn` · `NLP` · `Web Scraping` · `Cryptography`
+
+## Additional Work
+
+- Publish AI models and research artifacts through [Hugging Face](https://huggingface.co/Emran025/).
+- Maintain public repositories covering web applications, mobile products, backend systems, desktop tooling, and applied AI.
+- Interested in building reliable, maintainable software that connects clear product requirements with sound engineering decisions.
